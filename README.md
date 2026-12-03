@@ -1,2 +1,2 @@
 # PersonalProjects
-Onindus and everything else
+Everything else
